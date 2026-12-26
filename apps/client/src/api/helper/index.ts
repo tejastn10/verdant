@@ -70,7 +70,7 @@ const clearLocalStorage = (): void => {
 
 const getRequestConfig = (
 	customAPIConfig?: AxiosRequestConfig,
-	version: string = URLVersions.V1
+	_version: string = URLVersions.V1
 ): AxiosRequestConfig => {
 	let config = axiosRequestConfig;
 	let headers = axiosRequestConfig.headers;
