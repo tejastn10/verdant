@@ -39,5 +39,14 @@
 	"workspaces": [
 		"apps/*",
 		"packages/*"
-	]
+	],
+	"overrides": {
+		"glob@^10.0.0": "^14.0.6",
+		"glob@^13.0.0": "^14.0.6",
+		"minimatch@^9.0.0": "^11.0.27",
+		"minimatch@^10.0.0": "^11.0.27",
+		"@microsoft/tsdoc-config": {
+			"ajv": "^6.14.0"
+		}
+	}
 }
